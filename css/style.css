@@ -1,0 +1,501 @@
+/* global style */
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    font-family: "Inter Tight", sans-serif;
+}
+section{
+    padding-inline: 20px;
+}
+/* navbar */
+.navbar {
+    transition: all 0.4s ease;
+    background: transparent;
+    --bs-emphasis-color-rgb: white;
+    --bs-navbar-toggler-icon-bg: none;
+    padding: 20px;
+}
+
+.navbar-brand {
+    font-size: 1.25rem;
+    line-height: 1.625rem;
+    font-weight: 800;
+    letter-spacing: .0625rem;
+}
+
+.navbar-nav li {
+    font-size: 1rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+}
+
+.nav-item {
+    margin-inline: .75rem;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-link {
+    position: relative;
+    width: fit-content;
+}
+
+.nav-link::before {
+    content: '';
+    position: absolute;
+    width: 0%;
+    height: 1.8px;
+    background-color: var(--bs-emphasis-color-rgb);
+    bottom: 3px;
+    left: 0px;
+    transition: width 0.5s ease-in-out;
+}
+
+.nav-link:focus::before,
+.nav-link.active::before {
+    width: 100%;
+}
+
+.navbar-scrolled {
+    background-color: rgba(0, 0, 0, 0.9);
+    box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.05);
+}
+
+.nav-anim {
+    padding-block: 12px;
+}
+
+
+/* header style */
+
+
+header {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url(../img/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+    position: relative;
+}
+
+.typed-cursor {
+    display: inline;
+}
+
+header .header-content h2 {
+    font-size: clamp(48px,2vw,82px);
+    font-weight: 600;
+    line-height: 56px;
+    letter-spacing: 1.5px;
+    color: #fff;
+}
+
+header .header-content span {
+    font-size: clamp(32px,2vw,50px);
+    font-weight: 600;
+    line-height: 60px;
+    letter-spacing: 1.5px;
+    color: #fff;
+}
+
+/* about style */
+
+#about .container {
+    box-shadow: 0px 0px 10px 2px #DDDDDD;
+}
+
+.inner-2 h2 {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 38px;
+    color: rgb(30, 30, 30);
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.inner-2 h2::after {
+    content: "";
+    width: 100px;
+    height: 4px;
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    background-color: #0078FF;
+
+}
+
+.inner-2 p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 30px;
+    color: rgb(78, 78, 78);
+}
+
+.about-img ul li {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(78, 78, 78);
+}
+
+.about-img ul li span {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 26px;
+    color: rgb(30, 30, 30);
+}
+
+.skill h3 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 26px;
+    color: rgb(30, 30, 30);
+}
+
+.skill-content span {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(78, 78, 78);
+}
+
+.skill-content .progress {
+    height: 0.65rem;
+    border-radius: 0;
+}
+/* header */
+.line{
+    width: 45px;
+    height: 5px;
+    background-color: #0078FF;
+}
+/* services style */
+
+.services-head h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px;
+    color: rgb(30, 30, 30);
+}
+
+.services-head span {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(78, 78, 78);
+    position: relative;
+}
+
+
+.icon-in i {
+    font-size: 40px;
+    line-height: 0;
+    font-weight: 400;
+}
+
+.inner-3 {
+    box-shadow: 0px 0px 8px 1px #DDDDDD;
+}
+
+.inner-3 h3 {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 27px;
+    color: rgb(30, 30, 30);
+}
+
+.inner-3 p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(78, 78, 78);
+}
+
+.icon-co {
+    width: 120px;
+    height: 120px;
+    background-color: #0078FF;
+    transition: background-color 1s;
+}
+
+.icon-in {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    transition: background-color 0.3s;
+}
+
+.inner-3:hover .icon-co {
+    background-color: #CDE1F8;
+}
+
+.inner-3:hover .icon-in {
+    background-color: #0078FF;
+}
+
+.inner-3:hover i {
+    color: white;
+}
+
+/* overlay style */
+
+.overlay .container .row {
+    min-height: 380px;
+    height: 100%;
+    overflow: hidden;
+}
+
+.overlay {
+    background-image: linear-gradient(#0077ffb4), url(../img/counters-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 380px;
+    height: auto;
+}
+
+.icon-inner i {
+    font-size: 32px;
+    line-height: 48px;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+}
+
+.inner-4 p {
+    font-size: 32px;
+    line-height: 48px;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+}
+
+.inner-4 span {
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: rgb(255, 255, 255);
+}
+
+.icon-container {
+    width: 80px;
+    height: 80px;
+    border: 10px solid #CDE1F8;
+}
+
+/* WORK STYLE */
+
+.work-head h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px;
+    color: rgb(30, 30, 30);
+}
+
+.work-head span {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(78, 78, 78);
+    position: relative;
+}
+
+.work-content p {
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 23px;
+    color: rgb(30, 30, 30);
+}
+
+.work-content span {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 19px;
+    color: rgb(78, 78, 78);
+}
+
+.work-content .blue-web {
+    color: rgb(0, 120, 255);
+}
+
+.work-icon a i {
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 60px;
+    color: #0078ff;
+}
+
+.work-img img {
+    transition: all 1s;
+}
+
+.work-card:hover .work-img img {
+    transform: scale(1.3);
+}
+
+.card-container {
+    width: 33.3333;
+}
+
+.work-card {
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* slider style */
+
+.carousel {
+    background-image: linear-gradient(#0077ffb4), url(../img/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 128px 0;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.carousel-item h2 {
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 34px;
+    color: rgb(255, 255, 255);
+}
+
+.carousel-item p {
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 30px;
+    color: rgb(255, 255, 255);
+}
+
+/* BLOG STYLE */
+
+.blog-head h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 58px;
+    color: rgb(30, 30, 30);
+}
+
+.blog-head span {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(78, 78, 78);
+    position: relative;
+}
+
+.img-footer img {
+    width: 13%;
+}
+
+.blog-img img {
+    width: 100%;
+}
+
+.blog-content a h3 {
+    font-size: 21px;
+    font-weight: 500;
+    line-height: 25px;
+    color: rgb(30, 30, 30);
+    transition: all 0.5s;
+}
+
+.blog-content a h3:hover {
+    color: #0078ff;
+}
+
+.blog-content p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: rgb(78, 78, 78);
+}
+
+.badge {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 95%;
+    padding: 10px 20px;
+}
+
+/* section#blog .row>* {
+    padding-inline: 0;
+} */
+
+/* contact style */
+
+#contact {
+    background-image: linear-gradient(#0077ffb4), url(../img/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1) inset,
+}
+
+.contact-inner-1 h2::after,
+.contact-inner-2 h2::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 3.5px;
+    background-color: #0078FF;
+    bottom: -20px;
+    left: 0;
+}
+
+.contact-inner-2 p {
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+}
+
+.contact-inner-2 .list-1 li i {
+    color: #0078FF;
+}
+
+.list-2 li {
+    font-size: 19px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 3px solid #0078ff;
+    transition: all 0.5s;
+}
+
+.list-2 li:hover {
+    border: 3px solid #CDE1F8;
+    background-color: #0078ff;
+}
+
+.list-2 li:hover i {
+    color: white;
+}
+
+.btn {
+    border: 5px solid transparent;
+    transition: all 0.5s;
+    background-color: #0078ff;
+}
+
+.btn:hover {
+    background-color: #3393FF;
+    border: 5px solid #CDE1F8;
+}
+
+/* footer style */
+
+footer {
+    background-color: #0062D3;
+    color: #fff;
+}
